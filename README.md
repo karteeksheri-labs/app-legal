@@ -5,6 +5,7 @@ Public privacy, support and terms pages for my apps, published with GitHub Pages
 | App | Privacy | Support | Terms |
 |---|---|---|---|
 | [MorningMiles](https://karteeksheri-labs.github.io/app-legal/MorningMiles/) | [Privacy policy](https://karteeksheri-labs.github.io/app-legal/MorningMiles/privacy/) | [Support](https://karteeksheri-labs.github.io/app-legal/MorningMiles/support/) | [Apple's standard EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) |
+| [YearPact](https://karteeksheri-labs.github.io/app-legal/YearPact/) | [Privacy policy](https://karteeksheri-labs.github.io/app-legal/YearPact/privacy/) | [Support](https://karteeksheri-labs.github.io/app-legal/YearPact/support/) | [Apple's standard EULA](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) |
 
 ## Add an app
 

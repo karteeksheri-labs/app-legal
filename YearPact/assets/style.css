@@ -110,7 +110,7 @@ dd { margin: 0 }
 .shortcuts { display: none }
 .back { display: inline-block; margin-top: 36px; font-size: .95rem }
 details[open] summary { padding-bottom: 4px }
-details[open] p, details[open] ol { color: #c0c0c6; font-size: 1rem }
+details[open] p, details[open] ol, details[open] ul { color: #c0c0c6; font-size: 1rem }
 @media (max-width: 900px) {
   .reading { display: block; margin: 42px auto 60px; max-width: 660px }
   .contents { display: none }
